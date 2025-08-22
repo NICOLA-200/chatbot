@@ -42,3 +42,10 @@ def bag_of_words(tokenized_sentence, words):
             bag[idx] = 1
 
     return bag
+
+
+
+words = ["Organize", "organizes","organizing"]
+
+stemmed_words = [stem(w) for w in words]
+print(stemmed_words)
